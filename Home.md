@@ -1,3 +1,3 @@
 Welcome to the new-website wiki!
 
-This is a test!
+Please see the pages list for some notes about our initial zoom meeting for the website redesign project.
